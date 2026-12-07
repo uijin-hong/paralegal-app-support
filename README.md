@@ -1,5 +1,6 @@
-# ECFS Helper 지원
+# paralegal-app-support
 
-ECFS Helper의 지원 안내와 개인정보 처리방침 페이지입니다.
+전자소송 도우미(ECFS Helper)의 공개 지원 사이트입니다.
 
-https://uijin-hong.github.io/ecfs-helper-support/
+- [지원 안내](https://uijin-hong.github.io/paralegal-app-support/)
+- [개인정보 처리방침](https://uijin-hong.github.io/paralegal-app-support/privacy.html)
